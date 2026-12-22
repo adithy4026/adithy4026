@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Aditt 👋
 
-<!--
-**adithy4026/adithy4026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA student from Bengaluru  
+💻 Learning web development  
+🌱 Currently building my first projects with HTML & CSS  
+🍽️ Working on **FoodParadise**, my college mini project website
 
-Here are some ideas to get you started:
+## 🛠️ Learning
+- HTML
+- CSS
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+- Instagram: [@whotf.aditt](https://www.instagram.com/whotf.aditt/)
+- GitHub: [@adithy4026](https://github.com/adithy4026)
+
+> Nothing to see, just an empty account — absolutely. 🪐
